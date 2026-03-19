@@ -1,5 +1,5 @@
 import socket
-
+#this is CPSC 441, Assignment 1, for the client side of the file transfer and chat application.
 # --- Configuration constants ---
 PORT = 5050
 SERVER = socket.gethostbyname(socket.gethostname())  # Get local machine’s IP
