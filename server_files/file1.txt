@@ -1,0 +1,3 @@
+Hello,
+This is the text file named file1
+hehe
